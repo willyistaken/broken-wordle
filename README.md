@@ -1,4 +1,4 @@
-# borken-wordle
+# broken-wordle
 
 https://hackmd.io/jBjOcZ2aSPekKf6ugn9tlg
 
