@@ -1,28 +1,21 @@
 # broken-wordle
 
-https://hackmd.io/jBjOcZ2aSPekKf6ugn9tlg
+https://hackmd.io/7Y2BVnB0SwuREwvQ7qJncg
 
-2025 資訊營算法大地的關卡一
+2026 資訊營・算法大地的關卡一
 
 
-## 關主台詞
+簡報在 `slides/`：
 
-馬利歐：路易吉，我們快到，再撐一下！
+- `slides/說明.pdf` — 關卡規則說明
+- `slides/題解.pdf` — 解法題解
+- 兩份都用 XeLaTeX 編譯，主題前導檔為 `slides/coconut-theme.tex`
 
-（瓦利歐跳出）
-
-瓦利歐：哼哼哼～沒那麼簡單，小馬利歐！想通過這裡？先解開我們的挑戰吧！
-
-馬利歐：瓦利歐？瓦路易吉？又是你們！
-
-瓦利歐：這次是字謎遊戲，輸了就原地掉頭！
-
-馬利歐：來吧，瓦利歐！我們準備好了！
 
 
 ## 關卡資訊
 
-請先看上面連結的關卡介紹投影片，和關卡 google sheet
+請先看上面連結的關卡介紹投影片（或 `slides/` 內的 PDF），和關卡 google sheet
 
 關主分成關主A 和 關主B ，分別在兩個房間裡面，記得把答案表給小隊員
 
@@ -37,3 +30,13 @@ https://hackmd.io/jBjOcZ2aSPekKf6ugn9tlg
 7. 重複直到結束
 
 
+## 重新編譯簡報
+
+```sh
+cd slides
+xelatex 說明.tex
+xelatex 題解.tex
+```
+
+需要 XeLaTeX、`beamer`、`xeCJK`、`tcolorbox`，以及中文字型 `Microsoft JhengHei`
+（沒有的話可改 `coconut-theme.tex` 裡的 `\setCJKmainfont`）。
