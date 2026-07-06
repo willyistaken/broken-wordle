@@ -57,30 +57,31 @@
   \end{center}
   \vspace{0.6em}
   \begin{center}\large
-  經典的猜字遊戲：用一個個五字母單字，逼近藏起來的答案。
+  經典的猜字遊戲：用一個五字母單字，逼近藏起來的答案。
   \end{center}
 \end{frame}
 
 % ---------- Wordle 規則 ----------
 \begin{frame}{Wordle 規則}
   \begin{itemize}
-    \item 每次都問一個\textbf{合法（在字典裡）}的英文單字。
+    \item 每回合都問一個\textbf{合法（在字典裡）}的英文單字。
     \item 遊戲會用三種顏色標示每個字母：
       \begin{itemize}
         \item \tile{wgreen}{} \textbf{熟椰（綠）}：在答案中，\textbf{而且位置對了}。
         \item \tile{wyellow}{} \textbf{青椰（黃）}：在答案中，\textbf{但位置錯了}。
         \item \tile{wgray}{} \textbf{空殼（灰）}：根本\textbf{不在答案裡}。
       \end{itemize}
-    \item 用\textbf{越少次}詢問答對越好。
+    \item 用\textbf{越少回合}答對越好。
   \end{itemize}
+  \large\textcolor{red}{\textbf{我們今天一樣只有三個顏色，但塗色不用照這個規則走！}} \coconuticon
 \end{frame}
 
 % ---------- 搗蛋猴的字謎規則 ----------
-\begin{frame}{「壞掉的」椰島字謎}
+\begin{frame}{椰島字謎的規則}
   \begin{itemize}
-    \item 這是一場 Wordle，但回饋\textbf{會壞掉}。
-    \item 你猜的字會被塗上\textbf{真實顏色}──但\textbf{對手隊伍}有機會
-      \textbf{搖你的椰子樹}，把其中\textbf{一格換成別的顏色}。
+    \item 這是一場 Wordle，但顏色不再是由系統決定而是隊員先溝通好一套提示策略後手動塗上去，然而回饋可能\textbf{會壞掉}。
+    \item 每隊會被分成兩個隔離的小組，一組猜答案，一組塗顏色。
+    \item 猜的字會被塗上由塗色小組選定的顏色（一樣只有三種顏色） ── 但\textbf{對手隊伍}有機會\textbf{搖你的椰子樹：把其中一格換成別的顏色}。
     \item 整場遊戲，每隊只有\textbf{一次}搖樹改色的機會。
   \end{itemize}
   \vspace{0.6em}
@@ -92,9 +93,9 @@
 % ---------- 分組 ----------
 \begin{frame}{分組與場地}
   \begin{itemize}
-    \item \textbf{兩支隊伍同場較勁、平行進行}，各自猜各自的謎底，比誰先猜中。
+    \item \textbf{兩支隊伍同場較勁、平行進行}，各自猜各自的謎底，比誰花最少次數詢問猜中。
     \item 分成\textbf{兩間教室}，每支隊伍在兩間教室各派人手：
-    \item 總共分成\textbf{四組}，每一小組各有\textbf{六個人}。
+    \item 兩隊都分成兩組，共四組，每一小組各有\textbf{六個人}。
   \end{itemize}
   \vspace{0.5em}
   \begin{columns}
@@ -112,10 +113,10 @@
 % ---------- 回合流程 1 ----------
 \begin{frame}{回合流程（上）：兩隊平行開猜}
   \begin{enumerate}
-    \item 關主生出\textbf{兩個謎底}（每隊一個），都是\textbf{五個字母}的英文單字。
+    \item 兩隊先各自拆成兩小組並決定好\textbf{策略}，結束後負責塗色的組會被帶到\textbf{塗色教室}。
+    \item 塗色教室的關主生出\textbf{兩個謎底}（每隊一個），都是\textbf{五個字母}的英文單字。
     \item \textbf{兩隊同時}進行：在\textbf{猜題教室}裡，各隊猜\textbf{自己隊伍}的字，
       每次一個\textbf{合法英文單字}。
-    \item 猜的字送到\textbf{塗色教室}，由該隊塗上\textbf{真實顏色}，再傳回猜題教室。
   \end{enumerate}
   \vspace{0.5em}
   \begin{center}
@@ -132,22 +133,12 @@
 \begin{frame}{回合流程（下）：塗色與搗蛋}
   \begin{enumerate}
     \setcounter{enumi}{3}
-    \item 在塗色教室的隊伍，除了塗自己的顏色，還可以決定要不要把\textbf{對手}
-      某一回合的顏色\textbf{改掉一格}（整場\textbf{一次}機會）。
-    \item 哪一隊先把\textbf{正確答案}猜出來就\textbf{獲勝}──\textbf{用越少回合越好}。
+    \item 猜的字送到\textbf{塗色教室}，由該隊塗上自己選定（根據剛剛決定好的策略）的顏色。
+    \item 各自塗完自己的顏色後，還可以決定要不要把\textbf{對手}當回合的顏色\textbf{改掉一格}（整場\textbf{一次}機會）。
+    \item 塗完、改完後傳回\textbf{猜題教室}。
+    \item 重複步驟 3~6，哪一隊先把\textbf{正確答案}猜出來就\textbf{獲勝}──\textbf{用越少回合越好}。
   \end{enumerate}
   \vspace{0.8em}
-  \begin{center}
-  \begin{tikzpicture}
-    \node {\tile{wgreen}{S}};
-    \node at (1.1,0) {\tile{wyellow}{T}};
-    \node at (2.2,0) {\tile{wgray}{O}};
-    \node at (3.3,0) {\tile{wgray}{N}};
-    \node at (4.4,0) {\tile{wgreen}{E}};
-    \node[coral,font=\bfseries] at (2.2,-1.05) {對手搖樹，偷改了其中一格！};
-    \draw[-{Stealth},coral,line width=1.2pt] (2.2,-0.72) -- (2.2,-0.45);
-  \end{tikzpicture}
-  \end{center}
 \end{frame}
 
 % ---------- 精美圖示 ----------
@@ -156,21 +147,44 @@
   \vspace{0.1em}
   \includegraphics[width=0.82\textwidth]{flow.png}\\[0.2em]
   {\footnotesize\textcolor{coconut!70!black}{
-  上半 = 塗色教室（塗色＋改對手一格）　下半 = 猜題教室（出題猜字）　兩隊（方塊／圓形）同時進行}}
+  上半 = 塗色教室（塗色＋改對手一格）　下半 = 猜題教室（出題猜字）　\\ 兩隊（方塊／圓形）同時進行}}
   \vspace{0.3em}
   \begin{leafbox}
     \small 你拿到的，是\textbf{可能含一格謊言}的回饋──要從中反推出正確答案。怎麼辦？見〈題解〉！
   \end{leafbox}
 \end{frame}
 
+\begin{frame}{精美範例}
+  \begin{center}
+  \begin{tikzpicture}
+    \node[anchor=east,font=\bfseries,coconut] at (-0.6,0.55) {原本可能塗成};
+    \node at (0,0.55) {\tile{wgreen}{S}};
+    \node at (1.1,0.55) {\tile{wyellow}{T}};
+    \node at (2.2,0.55) {\tile{wgreen}{O}};
+    \node at (3.3,0.55) {\tile{wgray}{N}};
+    \node at (4.4,0.55) {\tile{wgreen}{E}};
+
+    \node[anchor=east,font=\bfseries,coconut] at (-0.6,-0.55) {猜題小組看到};
+    \node at (0,-0.55) {\tile{wgreen}{S}};
+    \node at (1.1,-0.55) {\tile{wyellow}{T}};
+    \node at (2.2,-0.55) {\tile{wgray}{O}};
+    \node at (3.3,-0.55) {\tile{wgray}{N}};
+    \node at (4.4,-0.55) {\tile{wgreen}{E}};
+
+    \draw[-{Stealth},coral,line width=1.2pt] (2.2,0.2) -- (2.2,-0.2);
+    \node[coral,font=\bfseries] at (2.2,-1.35) {對手搖樹，把第三格從綠改成灰！};
+    \node[deepsea,font=\bfseries] at (2.2,-1.9) {然後謎底可能是 WATCH，塗色不必照 Wordle};
+  \end{tikzpicture}
+  \end{center}
+\end{frame}
+
 % ---------- 注意事項 ----------
 \begin{frame}{注意事項}
   \begin{itemize}\small
-    \item \textbf{計時}：猜題教室每次 1 分鐘；塗色教室每次 1 分鐘 + 10 秒。
-    \item \textbf{次數}：作答最多 \textbf{8 次}，越少越好；\textbf{有一隊先答對就結束}。
-    \item \textbf{單字範圍}：因為不是考英文，謎底縮小到\textbf{ 700 多個}單字（約落在 4000 單內），
-      會提供\textbf{單字表}（\texttt{wordlist.pdf}，共 729 個）。
-    \item 但\textbf{猜題}所詢問的單字\textbf{不受此限}──只要 Wordle 允許就允許。
+    \item \textbf{計時}：猜題教室每次 1 分鐘；塗色教室每次 50 秒 + 20 秒。
+    \item \textbf{次數}：作答最多 \textbf{6 次}，沒猜出來則視為耗費 7 次；\textbf{有一隊以上答對則遊戲在這回合完結束}，此時對手不能改顏色。
+    \item \textbf{單字範圍}：謎底縮小到\textbf{ 729 個}單字（約落在 4000 單內），會提供\textbf{單字表}，每個小組會各有一張。
+    \item 但\textbf{猜題}所詢問的單字\textbf{不受此限} ── 只要 Wordle 允許就允許。
   \end{itemize}
   \vspace{0.8em}
   \begin{center}
